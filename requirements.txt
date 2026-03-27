@@ -1,0 +1,7 @@
+fastapi[all]
+uvicorn
+streamlit
+groq
+elevenlabs
+twilio
+python-multipart
